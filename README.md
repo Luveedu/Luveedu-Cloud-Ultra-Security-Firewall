@@ -51,6 +51,49 @@ http://YOUR_SERVER_IP:8182
 
 ---
 
+## 🔑 Licensing
+
+LCUSF requires a valid license to operate. After installation, the dashboard will present a **License Required** screen until a license is activated.
+
+### Getting a License
+
+Visit the Luveedu Cloud portal to purchase a license:
+
+```
+https://ultrasecurity.luveedu.dev/buy-license ( coming soon ) ( use demo license )
+```
+
+A **30-day free trial** is also available directly from the License Required page — no purchase needed to evaluate the platform.
+
+### Activating Your License
+
+1. Open the dashboard at `http://YOUR_SERVER_IP:8182`
+2. On the **License Required** screen, enter your license key in the **Activate a license** form
+3. Click **Activate License** — the server contacts the Luveedu portal to validate and bind the key
+4. On success, the dashboard loads immediately
+
+Each license key is bound to a single server IP at activation time.
+
+### Checking License Status
+
+From the command line:
+
+```bash
+lcusf --license-status
+```
+
+From the dashboard, navigate to **Settings → License Info** to view the full license details including key, type, expiry, and last validation timestamp.
+
+### Renewing or Managing Your License
+
+- **Renew:** `https://ultrasecurity.luveedu.dev/renew-license`
+- **Admin portal:** `https://cloud.luveedu.com`
+- **Support:** support@luveedu.com
+
+If your license is suspended or requires attention, use the **Refresh Status** button on the License Required page to re-sync with the portal immediately.
+
+---
+
 ## 🧠 Feature Reference
 
 ### 1. Dashboard — Real-Time Security Intelligence
